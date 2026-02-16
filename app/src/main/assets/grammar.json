@@ -1,0 +1,12 @@
+[
+  {"title": "～は～です", "formula": "体言 + は + 体言 + です", "meaning": "判断句：...是...", "exampleJp": "私は学生です。", "exampleCn": "我是学生。"},
+  {"title": "～は～ではありません", "formula": "体言 + は + 体言 + ではありません", "meaning": "否定句：...不是...", "exampleJp": "彼は先生ではありません。", "exampleCn": "他不是老师。"},
+  {"title": "～の～", "formula": "名1 + の + 名2", "meaning": "领属、属性：...的...", "exampleJp": "これは私の本です。", "exampleCn": "这是我的书。"},
+  {"title": "～も～", "formula": "体言 + も", "meaning": "也：...也...", "exampleJp": "私も学生です。", "exampleCn": "我也是学生。"},
+  {"title": "～に～があります/います", "formula": "地点 + に + 物/人 + があります/います", "meaning": "存在句：在某处有某物/人", "exampleJp": "部屋に机があります。", "exampleCn": "房间里有桌子。"},
+  {"title": "～を～ます", "formula": "体言 + を + 动词", "meaning": "宾语标志：做某事", "exampleJp": "ご飯を食べます。", "exampleCn": "吃饭。"},
+  {"title": "～へ行きます/来ます", "formula": "地点 + へ + 行く/来る", "meaning": "方向：去/来到某地", "exampleJp": "日本へ行きます。", "exampleCn": "去日本。"},
+  {"title": "～から～まで", "formula": "时间/地点 + から/まで", "meaning": "起点与终点：从...到...", "exampleJp": "9時から5時まで働きます。", "exampleCn": "从9点工作到5点。"},
+  {"title": "～で～", "formula": "名词(手段) + で", "meaning": "方式、手段：用/乘坐...", "exampleJp": "箸で食べます。", "exampleCn": "用筷子吃。"},
+  {"title": "～と～", "formula": "名1 + と + 名2", "meaning": "并列：和...", "exampleJp": "パンと卵を食べます。", "exampleCn": "吃面包和鸡蛋。"}
+]

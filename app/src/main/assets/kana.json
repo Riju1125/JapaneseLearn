@@ -1,0 +1,42 @@
+{
+  "seion": [
+    {"char": "あ", "pinyin": "a", "hanzi": "阿"}, {"char": "い", "pinyin": "i", "hanzi": "以"}, {"char": "う", "pinyin": "u", "hanzi": "屋"}, {"char": "え", "pinyin": "e", "hanzi": "诶"}, {"char": "お", "pinyin": "o", "hanzi": "欧"},
+    {"char": "か", "pinyin": "ka", "hanzi": "咖"}, {"char": "き", "pinyin": "ki", "hanzi": "气"}, {"char": "く", "pinyin": "ku", "hanzi": "枯"}, {"char": "け", "pinyin": "ke", "hanzi": "开"}, {"char": "こ", "pinyin": "ko", "hanzi": "阔"},
+    {"char": "さ", "pinyin": "sa", "hanzi": "撒"}, {"char": "し", "pinyin": "shi", "hanzi": "西"}, {"char": "す", "pinyin": "su", "hanzi": "斯"}, {"char": "せ", "pinyin": "se", "hanzi": "赛"}, {"char": "そ", "pinyin": "so", "hanzi": "搜"},
+    {"char": "た", "pinyin": "ta", "hanzi": "他"}, {"char": "ち", "pinyin": "chi", "hanzi": "七"}, {"char": "つ", "pinyin": "tsu", "hanzi": "茨"}, {"char": "て", "pinyin": "te", "hanzi": "贴"}, {"char": "と", "pinyin": "to", "hanzi": "托"},
+    {"char": "な", "pinyin": "na", "hanzi": "那"}, {"char": "に", "pinyin": "ni", "hanzi": "你"}, {"char": "ぬ", "pinyin": "nu", "hanzi": "奴"}, {"char": "ね", "pinyin": "ne", "hanzi": "内"}, {"char": "の", "pinyin": "no", "hanzi": "诺"},
+    {"char": "は", "pinyin": "ha", "hanzi": "哈"}, {"char": "ひ", "pinyin": "hi", "hanzi": "嘿"}, {"char": "ふ", "pinyin": "fu", "hanzi": "夫"}, {"char": "へ", "pinyin": "he", "hanzi": "嘿"}, {"char": "ほ", "pinyin": "ho", "hanzi": "吼"},
+    {"char": "ま", "pinyin": "ma", "hanzi": "妈"}, {"char": "み", "pinyin": "mi", "hanzi": "米"}, {"char": "む", "pinyin": "mu", "hanzi": "姆"}, {"char": "め", "pinyin": "me", "hanzi": "灭"}, {"char": "も", "pinyin": "mo", "hanzi": "某"},
+    {"char": "や", "pinyin": "ya", "hanzi": "鸭"}, {"char": "ゆ", "pinyin": "yu", "hanzi": "由"}, {"char": "よ", "pinyin": "yo", "hanzi": "哟"},
+    {"char": "ら", "pinyin": "la", "hanzi": "拉"}, {"char": "り", "pinyin": "li", "hanzi": "里"}, {"char": "る", "pinyin": "lu", "hanzi": "路"}, {"char": "れ", "pinyin": "le", "hanzi": "累"}, {"char": "ろ", "pinyin": "lo", "hanzi": "洛"},
+    {"char": "わ", "pinyin": "wa", "hanzi": "挖"}, {"char": "を", "pinyin": "o", "hanzi": "欧"}, {"char": "ん", "pinyin": "n", "hanzi": "嗯"}
+  ],
+  "katakana": [
+    {"char": "ア", "pinyin": "a", "hanzi": "阿"}, {"char": "イ", "pinyin": "i", "hanzi": "以"}, {"char": "ウ", "pinyin": "u", "hanzi": "屋"}, {"char": "エ", "pinyin": "e", "hanzi": "诶"}, {"char": "オ", "pinyin": "o", "hanzi": "欧"},
+    {"char": "カ", "pinyin": "ka", "hanzi": "咖"}, {"char": "キ", "pinyin": "ki", "hanzi": "气"}, {"char": "ク", "pinyin": "ku", "hanzi": "枯"}, {"char": "ケ", "pinyin": "ke", "hanzi": "开"}, {"char": "コ", "pinyin": "ko", "hanzi": "阔"},
+    {"char": "サ", "pinyin": "sa", "hanzi": "撒"}, {"char": "シ", "pinyin": "shi", "hanzi": "西"}, {"char": "ス", "pinyin": "su", "hanzi": "斯"}, {"char": "セ", "pinyin": "se", "hanzi": "赛"}, {"char": "ソ", "pinyin": "so", "hanzi": "搜"},
+    {"char": "タ", "pinyin": "ta", "hanzi": "他"}, {"char": "チ", "pinyin": "chi", "hanzi": "七"}, {"char": "ツ", "pinyin": "tsu", "hanzi": "茨"}, {"char": "テ", "pinyin": "te", "hanzi": "贴"}, {"char": "ト", "pinyin": "to", "hanzi": "托"},
+    {"char": "ナ", "pinyin": "na", "hanzi": "那"}, {"char": "ニ", "pinyin": "ni", "hanzi": "你"}, {"char": "ヌ", "pinyin": "nu", "hanzi": "奴"}, {"char": "ネ", "pinyin": "ne", "hanzi": "内"}, {"char": "ノ", "pinyin": "no", "hanzi": "诺"},
+    {"char": "ハ", "pinyin": "ha", "hanzi": "哈"}, {"char": "ヒ", "pinyin": "hi", "hanzi": "嘿"}, {"char": "フ", "pinyin": "fu", "hanzi": "夫"}, {"char": "ヘ", "pinyin": "he", "hanzi": "嘿"}, {"char": "ホ", "pinyin": "ho", "hanzi": "吼"},
+    {"char": "マ", "pinyin": "ma", "hanzi": "妈"}, {"char": "ミ", "pinyin": "mi", "hanzi": "米"}, {"char": "ム", "pinyin": "mu", "hanzi": "姆"}, {"char": "メ", "pinyin": "me", "hanzi": "灭"}, {"char": "モ", "pinyin": "mo", "hanzi": "某"},
+    {"char": "ヤ", "pinyin": "ya", "hanzi": "鸭"}, {"char": "ユ", "pinyin": "yu", "hanzi": "由"}, {"char": "ヨ", "pinyin": "yo", "hanzi": "哟"},
+    {"char": "ラ", "pinyin": "la", "hanzi": "拉"}, {"char": "リ", "pinyin": "li", "hanzi": "里"}, {"char": "尔", "pinyin": "lu", "hanzi": "路"}, {"char": "レ", "pinyin": "le", "hanzi": "累"}, {"char": "ロ", "pinyin": "lo", "hanzi": "洛"},
+    {"char": "ワ", "pinyin": "wa", "hanzi": "挖"}, {"char": "ヲ", "pinyin": "o", "hanzi": "欧"}, {"char": "ン", "pinyin": "n", "hanzi": "嗯"}
+  ],
+  "dakuon": [
+    {"char": "が", "pinyin": "ga", "hanzi": "尬"}, {"char": "ぎ", "pinyin": "gi", "hanzi": "给"}, {"char": "ぐ", "pinyin": "gu", "hanzi": "古"}, {"char": "げ", "pinyin": "ge", "hanzi": "盖"}, {"char": "ご", "pinyin": "go", "hanzi": "过"},
+    {"char": "ざ", "pinyin": "za", "hanzi": "扎"}, {"char": "じ", "pinyin": "ji", "hanzi": "机"}, {"char": "ず", "pinyin": "zu", "hanzi": "兹"}, {"char": "ぜ", "pinyin": "ze", "hanzi": "贼"}, {"char": "ぞ", "pinyin": "zo", "hanzi": "左"},
+    {"char": "だ", "pinyin": "da", "hanzi": "大"}, {"char": "ぢ", "pinyin": "ji", "hanzi": "机"}, {"char": "づ", "pinyin": "zu", "hanzi": "兹"}, {"char": "で", "pinyin": "de", "hanzi": "得"}, {"char": "ど", "pinyin": "do", "hanzi": "多"},
+    {"char": "ば", "pinyin": "ba", "hanzi": "吧"}, {"char": "び", "pinyin": "bi", "hanzi": "逼"}, {"char": "ぶ", "pinyin": "bu", "hanzi": "步"}, {"char": "べ", "pinyin": "be", "hanzi": "呗"}, {"char": "ぼ", "pinyin": "bo", "hanzi": "波"},
+    {"char": "ぱ", "pinyin": "pa", "hanzi": "啪"}, {"char": "ぴ", "pinyin": "pi", "hanzi": "皮"}, {"char": "ぷ", "pinyin": "pu", "hanzi": "普"}, {"char": "ぺ", "pinyin": "pe", "hanzi": "呸"}, {"char": "ぽ", "pinyin": "po", "hanzi": "跑"}
+  ],
+  "youon": [
+    {"char": "きゃ", "pinyin": "kya", "hanzi": "恰"}, {"char": "きゅ", "pinyin": "kyu", "hanzi": "丘"}, {"char": "きょ", "pinyin": "kyo", "hanzi": "翘"},
+    {"char": "しゃ", "pinyin": "sha", "hanzi": "夏"}, {"char": "しゅ", "pinyin": "shu", "hanzi": "修"}, {"char": "しょ", "pinyin": "sho", "hanzi": "笑"},
+    {"char": "ちゃ", "pinyin": "cha", "hanzi": "恰"}, {"char": "ちゅ", "pinyin": "chu", "hanzi": "抽"}, {"char": "ちょ", "pinyin": "cho", "hanzi": "敲"},
+    {"char": "にゃ", "pinyin": "nya", "hanzi": "娘"}, {"char": "にゅ", "pinyin": "nyu", "hanzi": "牛"}, {"char": "にょ", "pinyin": "nyo", "hanzi": "尿"},
+    {"char": "ひゃ", "pinyin": "hya", "hanzi": "虾"}, {"char": "ひゅ", "pinyin": "hyu", "hanzi": "休"}, {"char": "ひょ", "pinyin": "hyo", "hanzi": "标"},
+    {"char": "みゃ", "pinyin": "mya", "hanzi": "喵"}, {"char": "みゅ", "pinyin": "myu", "hanzi": "缪"}, {"char": "みょ", "pinyin": "myo", "hanzi": "妙"},
+    {"char": "りゃ", "pinyin": "rya", "hanzi": "俩"}, {"char": "りゅ", "pinyin": "ryu", "hanzi": "溜"}, {"char": "りょ", "pinyin": "ryo", "hanzi": "料"}
+  ]
+}

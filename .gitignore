@@ -1,0 +1,42 @@
+# --------------------
+# IntelliJ IDEA
+# --------------------
+*.iml
+/.idea/
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+
+# --------------------
+# Gradle
+# --------------------
+.gradle/
+/build/
+/captures/
+/.externalNativeBuild
+/.cxx
+
+# --------------------
+# Local configuration
+# --------------------
+local.properties
+/local.properties
+
+# --------------------
+# OS files
+# --------------------
+.DS_Store
+Thumbs.db
+
+# --------------------
+# Logs
+# --------------------
+*.log
+
+# --------------------
+# Kotlin/Java output (optional)
+# --------------------
+out/
